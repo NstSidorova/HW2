@@ -1,1 +1,1 @@
-export const age = "27"
+export const age = "27";

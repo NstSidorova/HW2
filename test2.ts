@@ -1,1 +1,1 @@
-export const course = "Автоматизированному тестированию Java Script"
+export const course = "Автоматизированному тестированию Java Script";
