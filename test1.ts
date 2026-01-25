@@ -1,1 +1,1 @@
-export const name = "Настя"
+export const name = "Настя";
